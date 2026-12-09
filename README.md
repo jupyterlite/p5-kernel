@@ -77,9 +77,9 @@ python -m webbrowser http://localhost:8000/
 - https://p5js.org/tutorials/
 - https://p5js.org/reference/ API docs
 - https://p5js.org/examples/
-  - https://p5js.org/examples/angles-and-motion-sine-cosine/
-  - https://p5js.org/examples/animation-and-variables-animation-with-events/
-- https://p5js.org/examples/classes-and-objects-snowflakes/
+  - https://p5js.org/examples/Angles-And-Motion-Sine-Cosine/
+  - https://p5js.org/examples/Animation-And-Variables-Animation-With-Events/
+- https://p5js.org/examples/Classes-And-Objects-Snowflakes/
 - https://github.com/processing/p5.js/wiki/Beyond-the-canvas#creating-html-images
 - https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#introducing-webgl-in-p5js
 - Summer of Code
